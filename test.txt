@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 main
+=======
+helloworld
+>>>>>>> testbranch
